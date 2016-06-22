@@ -1,5 +1,3 @@
-# Salesforce and Stripe connection
-
 MinnPost uses Stripe for payment processing, and uses Salesforce to store records for each donation, and a Python/Flask app to tie it together. We've used the Texas Tribune app, and forked it.
 
 ## Salesforce
